@@ -1,0 +1,223 @@
+{
+  "version": 2,
+  "dgSpecHash": "L5VN6pDi+Xw=",
+  "success": true,
+  "projectFilePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.0\\microsoft.extensions.configuration.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.0\\microsoft.extensions.configuration.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.configuration.binder\\10.0.0\\microsoft.extensions.configuration.binder.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.configuration.commandline\\10.0.0\\microsoft.extensions.configuration.commandline.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.configuration.environmentvariables\\10.0.0\\microsoft.extensions.configuration.environmentvariables.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\10.0.0\\microsoft.extensions.configuration.fileextensions.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.configuration.json\\10.0.0\\microsoft.extensions.configuration.json.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.configuration.usersecrets\\10.0.0\\microsoft.extensions.configuration.usersecrets.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.0\\microsoft.extensions.dependencyinjection.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.diagnostics\\10.0.0\\microsoft.extensions.diagnostics.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.diagnostics.abstractions\\10.0.0\\microsoft.extensions.diagnostics.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.fileproviders.abstractions\\10.0.0\\microsoft.extensions.fileproviders.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.fileproviders.physical\\10.0.0\\microsoft.extensions.fileproviders.physical.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.filesystemglobbing\\10.0.0\\microsoft.extensions.filesystemglobbing.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.hosting\\10.0.0\\microsoft.extensions.hosting.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.hosting.abstractions\\10.0.0\\microsoft.extensions.hosting.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.logging\\10.0.0\\microsoft.extensions.logging.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.logging.configuration\\10.0.0\\microsoft.extensions.logging.configuration.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.logging.console\\10.0.0\\microsoft.extensions.logging.console.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.logging.debug\\10.0.0\\microsoft.extensions.logging.debug.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.logging.eventlog\\10.0.0\\microsoft.extensions.logging.eventlog.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.logging.eventsource\\10.0.0\\microsoft.extensions.logging.eventsource.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.options\\10.0.0\\microsoft.extensions.options.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.options.configurationextensions\\10.0.0\\microsoft.extensions.options.configurationextensions.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.0\\microsoft.extensions.primitives.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.win32.systemevents\\8.0.0\\microsoft.win32.systemevents.8.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\opencvsharp4\\4.11.0.20250507\\opencvsharp4.4.11.0.20250507.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\opencvsharp4.extensions\\4.11.0.20250507\\opencvsharp4.extensions.4.11.0.20250507.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\opencvsharp4.runtime.win\\4.11.0.20250507\\opencvsharp4.runtime.win.4.11.0.20250507.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.0\\system.diagnostics.diagnosticsource.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\system.diagnostics.eventlog\\10.0.0\\system.diagnostics.eventlog.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\system.drawing.common\\8.0.11\\system.drawing.common.8.0.11.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\system.io.pipelines\\10.0.0\\system.io.pipelines.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\system.memory\\4.6.3\\system.memory.4.6.3.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\system.text.encodings.web\\10.0.0\\system.text.encodings.web.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\system.text.json\\10.0.0\\system.text.json.10.0.0.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.16\\microsoft.netcore.app.ref.9.0.16.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.16\\microsoft.windowsdesktop.app.ref.9.0.16.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.16\\microsoft.aspnetcore.app.ref.9.0.16.nupkg.sha512",
+    "C:\\Users\\ThePC\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.16\\microsoft.netcore.app.host.win-x64.9.0.16.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'G:\\usb\\nuget-packages' doesn't exist.",
+      "projectPath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\PatchCoreSharp.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

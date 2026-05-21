@@ -1,0 +1,220 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\PatchCoreSharp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|d:\\projects\\patchcoresharp\\patchcoresharp\\services\\patchcoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|solutionrelative:patchcoresharp\\services\\patchcoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|d:\\projects\\patchcoresharp\\patchcoresharp\\models\\patchcoremodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|solutionrelative:patchcoresharp\\models\\patchcoremodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|d:\\projects\\patchcoresharp\\patchcoresharp\\models\\patchfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|solutionrelative:patchcoresharp\\models\\patchfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|d:\\projects\\patchcoresharp\\patchcoresharp\\models\\inferenceresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|solutionrelative:patchcoresharp\\models\\inferenceresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|d:\\projects\\patchcoresharp\\patchcoresharp\\models\\imagedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|solutionrelative:patchcoresharp\\models\\imagedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|d:\\projects\\patchcoresharp\\patchcoresharp\\interfaces\\iimageprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|solutionrelative:patchcoresharp\\interfaces\\iimageprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|d:\\projects\\patchcoresharp\\patchcoresharp\\interfaces\\iloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|solutionrelative:patchcoresharp\\interfaces\\iloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|d:\\projects\\patchcoresharp\\patchcoresharp\\services\\opencvimageprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|solutionrelative:patchcoresharp\\services\\opencvimageprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|d:\\projects\\patchcoresharp\\patchcoresharp\\services\\opencvcameraservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|solutionrelative:patchcoresharp\\services\\opencvcameraservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|d:\\projects\\patchcoresharp\\patchcoresharp\\models\\cameraframeeventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|solutionrelative:patchcoresharp\\models\\cameraframeeventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|d:\\projects\\patchcoresharp\\patchcoresharp\\models\\trainingoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|solutionrelative:patchcoresharp\\models\\trainingoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|d:\\projects\\patchcoresharp\\patchcoresharp\\models\\trainingprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCAA1674-E947-86B7-734A-632DC36E16F9}|PatchCoreSharp\\PatchCoreSharp.csproj|solutionrelative:patchcoresharp\\models\\trainingprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IImageProcessor.cs",
+              "DocumentMoniker": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Interfaces\\IImageProcessor.cs",
+              "RelativeDocumentMoniker": "PatchCoreSharp\\Interfaces\\IImageProcessor.cs",
+              "ToolTip": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Interfaces\\IImageProcessor.cs",
+              "RelativeToolTip": "PatchCoreSharp\\Interfaces\\IImageProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:19:26.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ILoggerService.cs",
+              "DocumentMoniker": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Interfaces\\ILoggerService.cs",
+              "RelativeDocumentMoniker": "PatchCoreSharp\\Interfaces\\ILoggerService.cs",
+              "ToolTip": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Interfaces\\ILoggerService.cs",
+              "RelativeToolTip": "PatchCoreSharp\\Interfaces\\ILoggerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:19:25.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OpenCvImageProcessor.cs",
+              "DocumentMoniker": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Services\\OpenCvImageProcessor.cs",
+              "RelativeDocumentMoniker": "PatchCoreSharp\\Services\\OpenCvImageProcessor.cs",
+              "ToolTip": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Services\\OpenCvImageProcessor.cs",
+              "RelativeToolTip": "PatchCoreSharp\\Services\\OpenCvImageProcessor.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:00:43.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CameraFrameEventArgs.cs",
+              "DocumentMoniker": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Models\\CameraFrameEventArgs.cs",
+              "RelativeDocumentMoniker": "PatchCoreSharp\\Models\\CameraFrameEventArgs.cs",
+              "ToolTip": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Models\\CameraFrameEventArgs.cs",
+              "RelativeToolTip": "PatchCoreSharp\\Models\\CameraFrameEventArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:00:39.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ImageData.cs",
+              "DocumentMoniker": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Models\\ImageData.cs",
+              "RelativeDocumentMoniker": "PatchCoreSharp\\Models\\ImageData.cs",
+              "ToolTip": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Models\\ImageData.cs",
+              "RelativeToolTip": "PatchCoreSharp\\Models\\ImageData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:00:37.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TrainingOptions.cs",
+              "DocumentMoniker": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Models\\TrainingOptions.cs",
+              "RelativeDocumentMoniker": "PatchCoreSharp\\Models\\TrainingOptions.cs",
+              "ToolTip": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Models\\TrainingOptions.cs",
+              "RelativeToolTip": "PatchCoreSharp\\Models\\TrainingOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:00:34.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TrainingProgress.cs",
+              "DocumentMoniker": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Models\\TrainingProgress.cs",
+              "RelativeDocumentMoniker": "PatchCoreSharp\\Models\\TrainingProgress.cs",
+              "ToolTip": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Models\\TrainingProgress.cs",
+              "RelativeToolTip": "PatchCoreSharp\\Models\\TrainingProgress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:00:30.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PatchFeature.cs",
+              "DocumentMoniker": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Models\\PatchFeature.cs",
+              "RelativeDocumentMoniker": "PatchCoreSharp\\Models\\PatchFeature.cs",
+              "ToolTip": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Models\\PatchFeature.cs",
+              "RelativeToolTip": "PatchCoreSharp\\Models\\PatchFeature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:00:18.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PatchCoreModel.cs",
+              "DocumentMoniker": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Models\\PatchCoreModel.cs",
+              "RelativeDocumentMoniker": "PatchCoreSharp\\Models\\PatchCoreModel.cs",
+              "ToolTip": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Models\\PatchCoreModel.cs",
+              "RelativeToolTip": "PatchCoreSharp\\Models\\PatchCoreModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:00:22.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatchCoreService.cs",
+              "DocumentMoniker": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Services\\PatchCoreService.cs",
+              "RelativeDocumentMoniker": "PatchCoreSharp\\Services\\PatchCoreService.cs",
+              "ToolTip": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Services\\PatchCoreService.cs",
+              "RelativeToolTip": "PatchCoreSharp\\Services\\PatchCoreService.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAD4vzwAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:01:03.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InferenceResult.cs",
+              "DocumentMoniker": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Models\\InferenceResult.cs",
+              "RelativeDocumentMoniker": "PatchCoreSharp\\Models\\InferenceResult.cs",
+              "ToolTip": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Models\\InferenceResult.cs",
+              "RelativeToolTip": "PatchCoreSharp\\Models\\InferenceResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:19:28.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OpenCvCameraService.cs",
+              "DocumentMoniker": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Services\\OpenCvCameraService.cs",
+              "RelativeDocumentMoniker": "PatchCoreSharp\\Services\\OpenCvCameraService.cs",
+              "ToolTip": "D:\\Projects\\PatchCoreSharp\\PatchCoreSharp\\Services\\OpenCvCameraService.cs",
+              "RelativeToolTip": "PatchCoreSharp\\Services\\OpenCvCameraService.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAuwB8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:00:45.095Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
